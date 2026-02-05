@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #0a0a0c;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: 'Orbitron', sans-serif;
+}
+
+.wrapper {
+  perspective: 1000px;
+}
+
+.neon-calculator {
+  background: #17181a;
+  padding: 30px;
+  border-radius: 40px;
+  box-shadow: 20px 20px 60px #050505, -5px -5px 20px #202124;
+  width: 350px;
+  border: 1px solid #2c2e33;
+}
+
+.screen {
+  background: #1d1f23;
+  padding: 20px;
+  border-radius: 20px;
+  text-align: right;
+  margin-bottom: 30px;
+  min-height: 100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-shadow: inset 5px 5px 10px #121315, inset -5px -5px 10px #282b31;
+}
+
+.input-view {
+  color: #888;
+  font-size: 1.2rem;
+  margin-bottom: 5px;
+  word-wrap: break-word;
+}
+
+.result-view {
+  color: #00ffcc;
+  font-size: 2.2rem;
+  text-shadow: 0 0 10px rgba(0, 255, 204, 0.4);
+  word-wrap: break-word;
+}
+
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+button {
+  width: 65px;
+  height: 65px;
+  border: none;
+  border-radius: 50%;
+  background: #17181a;
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+  box-shadow: 5px 5px 10px #0a0a0b, -5px -5px 10px #242629;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+button:active {
+  box-shadow: inset 2px 2px 5px #0a0a0b, inset -2px -2px 5px #242629;
+  transform: scale(0.95);
+}
+
+/* Operators and Functions */
+.btn-func {
+  color: #ff5e5e;
+}
+
+.btn-op {
+  color: #00ffcc;
+}
+
+.btn-equal {
+  grid-column: span 2;
+  width: 145px;
+  border-radius: 35px;
+  background: linear-gradient(145deg, #00e6b8, #00b38f);
+  color: #000;
+  box-shadow: 0 0 20px rgba(0, 255, 204, 0.3);
+}
+
+.btn-equal:hover {
+  box-shadow: 0 0 30px rgba(0, 255, 204, 0.5);
+}
+
+button:hover {
+  background: #1f2125;
+}
